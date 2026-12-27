@@ -1,0 +1,8 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name":"Lyme dashboard","type":"debugpy","request":"launch","program":"${workspaceFolder}/dashboard.py","cwd":"${workspaceFolder}"},
+    {"name":"Offline experiment","type":"debugpy","request":"launch","module":"src.train","args":["smoke"],"cwd":"${workspaceFolder}"},
+    {"name":"Test pipeline and dashboard","type":"debugpy","request":"launch","module":"pytest","args":["-q","-rs"],"cwd":"${workspaceFolder}"}
+  ]
+}
