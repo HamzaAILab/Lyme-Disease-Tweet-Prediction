@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+runs/
+*.py[cod]
+*.joblib
+*.pt
+.env
+.DS_Store

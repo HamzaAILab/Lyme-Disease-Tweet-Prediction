@@ -1,0 +1,20 @@
+seed: 42
+output: runs
+emoji_rate: 0.30
+independent_emoji: false
+countries: [US, GB, CA, AU, FR, DE, ES, PT, IT, NL, BE, LU, CH, AT, PL, CZ, SK, HU, SI, HR, RS, RO, BG, GR, IE, SE, "NO", FI, DK, EE, LV, LT, UA, TR, IN, CN, JP, KR, NZ, ZA, MX, BR, AR, CL, IL, SG]
+leading_weights: [80, 8, 8, 4]
+features: 5000
+projection: 128
+length: 128
+epochs: 3
+batch: 64
+microbatch: 4
+lr: 0.00002
+decay: 0.001
+threshold: 0.5
+download: false
+checkpoints:
+  distilbert: [distilbert/distilbert-base-uncased, main]
+  albert: [albert/albert-xxlarge-v2, main]
+  bertweet: [vinai/bertweet-base, main]

@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: Please cite the published article when using this reconstruction.
+title: Large Language Models for Lyme Disease Prediction Using Self-Reported Tweets
+authors:
+- name: Hamza AI Lab
+repository-code: https://github.com/HamzaAILab/Lyme-Disease-Tweet-Prediction
+preferred-citation:
+  type: article
+  authors:
+  - given-names: Elda Kokoe Elolo
+    family-names: Laison
+  - given-names: Mohamed
+    family-names: Hamza Ibrahim
+  - given-names: Srikanth
+    family-names: Boligarla
+  - given-names: Jiaxin
+    family-names: Li
+  - given-names: Raja
+    family-names: Mahadevan
+  - given-names: Austen
+    family-names: Ng
+  - given-names: Venkataraman
+    family-names: Muthuramalingam
+  - given-names: Wee Yi
+    family-names: Lee
+  - given-names: Yijun
+    family-names: Yin
+  - given-names: Bouchra R
+    family-names: Nasri
+  title: 'Identifying Potential Lyme Disease Cases Using Self-Reported Worldwide Tweets:
+    Deep Learning Modeling Approach Enhanced With Sentimental Words Through Emojis'
+  journal: Journal of Medical Internet Research
+  volume: 25
+  year: 2023
+  doi: 10.2196/47014
+  url: https://www.jmir.org/2023/1/e47014/
