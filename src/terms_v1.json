@@ -1,0 +1,107 @@
+{
+  "erythema migrans": [
+    "erythema migrans"
+  ],
+  "carditis": [
+    "carditis"
+  ],
+  "fever": [
+    "fever"
+  ],
+  "rash": [
+    "rash"
+  ],
+  "headache": [
+    "headache",
+    "headaches"
+  ],
+  "fatigue": [
+    "fatigue"
+  ],
+  "chills": [
+    "chills"
+  ],
+  "nausea": [
+    "nausea"
+  ],
+  "vomiting": [
+    "vomiting"
+  ],
+  "dizziness": [
+    "dizziness"
+  ],
+  "sleepiness": [
+    "sleepiness",
+    "sleepy"
+  ],
+  "hallucinations": [
+    "hallucinations"
+  ],
+  "depression": [
+    "depression"
+  ],
+  "numbness": [
+    "numbness"
+  ],
+  "tingling": [
+    "tingling"
+  ],
+  "facial paralysis": [
+    "facial paralysis"
+  ],
+  "palpitations": [
+    "palpitations",
+    "palpitation"
+  ],
+  "borrelial lymphocytoma": [
+    "borrelial lymphocytoma"
+  ],
+  "anxiety": [
+    "anxiety"
+  ],
+  "memory loss": [
+    "memory loss"
+  ],
+  "joint aches": [
+    "joint aches",
+    "joint pain"
+  ],
+  "muscle aches": [
+    "muscle aches"
+  ],
+  "swollen lymph nodes": [
+    "swollen lymph nodes",
+    "lymph nodes"
+  ],
+  "neck stiffness": [
+    "neck stiffness"
+  ],
+  "nerve pain": [
+    "nerve pain"
+  ],
+  "arthritis": [
+    "arthritis"
+  ],
+  "shortness of breath": [
+    "shortness of breath"
+  ],
+  "irregular heartbeat": [
+    "irregular heartbeat"
+  ],
+  "shooting pains": [
+    "shooting pains"
+  ],
+  "skin redness": [
+    "skin redness"
+  ],
+  "tick bite": [
+    "tick bite"
+  ],
+  "acrodermatitis chronica atrophicans": [
+    "acrodermatitis chronica atrophicans"
+  ],
+  "migraine": [
+    "migraine",
+    "migraines"
+  ]
+}
