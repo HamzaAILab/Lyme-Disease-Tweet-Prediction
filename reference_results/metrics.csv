@@ -1,0 +1,15 @@
+View,Model,Accuracy,Average F1,Precision,Recall
+Plain,AdaBoost,76.6,76.0,96.5,62.7
+Plain,Random forest,76.6,76.0,96.5,62.7
+Plain,Logistic regression,76.6,76.7,93.4,65.0
+Plain,MLP,76.5,75.9,96.9,62.3
+Plain,SVM,76.5,76.5,93.4,64.8
+Plain,KNN,71.8,79.6,69.4,93.2
+Plain,QDA,76.6,76.6,93.5,64.8
+Plain,Naive Bayes,73.7,75.6,83.7,68.9
+Plain,DistilBERT,89.2,88.2,96.8,81.0
+Plain,ALBERT,88.4,87.3,96.6,79.7
+Plain,BERTweet,90.0,89.3,97.1,82.6
+Enhanced,BERTweet,95.2,94.9,98.8,91.2
+Enhanced,ALBERT,93.9,93.1,97.3,89.2
+Enhanced,DistilBERT,94.1,93.8,97.5,90.4
