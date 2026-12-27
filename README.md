@@ -66,4 +66,4 @@ Run `python -m pytest -q -rs` with the environment interpreter to test the imple
 
 Laison EKE, Hamza Ibrahim M, Boligarla S, Li J, Mahadevan R, Ng A, Muthuramalingam V, Lee WY, Yin Y, Nasri BR. [Identifying Potential Lyme Disease Cases Using Self-Reported Worldwide Tweets: Deep Learning Modeling Approach Enhanced With Sentimental Words Through Emojis](https://www.jmir.org/2023/1/e47014/). *Journal of Medical Internet Research*. 2023;25:e47014. [doi:10.2196/47014](https://doi.org/10.2196/47014).
 
-Figure 1 (unchanged) and the transcribed study tables © 2023 the authors listed above. First published in the *Journal of Medical Internet Research* on October 16, 2023 under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The dashboard image and synthetic results were produced for this reconstruction.
+Figure 1 (unchanged) and the transcribed study tables © 2023 the authors listed above. First published in the *Journal of Medical Internet Research* on October 16, 2023 under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
